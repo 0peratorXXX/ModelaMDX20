@@ -1,4 +1,5 @@
 # Modela MDX-20
+![Modela MDX-20 Milling Machine](images/modela.jpg)
 ## A Beginner's Guide to Making PCBs
 
 This guide explains how to use the Roland Modela MDX-20 milling machine to make printed circuit boards (PCBs).
