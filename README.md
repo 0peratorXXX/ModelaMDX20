@@ -67,12 +67,10 @@ To replace it:
 
 1. Use the UP button on the machine to raise the milling head.
 2. Hold the milling bit with one finger so it cannot fall out.
-![Modela MDX-20 Milling Machine](PHOTOS/bitinmachine.jpeg)
-![Modela MDX-20 Milling Machine](PHOTOS/bitinhand.jpeg)
-4. Loosen the small grub screw that holds the bit in place.
-5. Carefully remove the old bit.
-6. Insert the new bit fully into the holder, leaving a small amount of the bit sticking out.
-7. Tighten the grub screw.
+3. Loosen the small grub screw that holds the bit in place.
+4. Carefully remove the old bit.
+5. Insert the new bit fully into the holder, leaving a small amount of the bit sticking out.
+6. Tighten the grub screw.
 
 **Important:** Always hold the milling bit when loosening the grub screw. If it falls, it can break.
 
