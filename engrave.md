@@ -68,7 +68,7 @@ You can add:
 
 ![Example Dr. Engrave design](PHOTOS/exampledesign.jpeg)
 
-[INSERT PHOTO: Finished engraved example]
+![Finished engraved example](PHOTOS/example.jpeg)
 
 Make sure your design fits inside the smaller rectangle. Anything outside of it might not end up where you expect!
 
@@ -141,9 +141,7 @@ There are quite a few of them.
 
 Now it's time to prepare the actual machine.
 
-**Step 20.** Set up the interlock mechanism using the designated metal safety guard/interlock arrangement.
-
-[INSERT PHOTO: Metal guard and interlock setup]
+**Step 20.** Add the metal interlock (the chunk of metal to press down the safety switch into the interlock mechanism.
 
 **Step 21.** Make sure the correct cutting bit is installed.
 
