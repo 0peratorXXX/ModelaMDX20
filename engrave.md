@@ -29,7 +29,7 @@ This software allows you to design your own engraved items, from simple text and
 
 **Step 6.** Set the rectangle's dimensions to match the size of your material.
 
-[INSERT PHOTO: Rectangle properties window]
+[Rectangle properties window](PHOTOS/properties (1).png)
 
 This rectangle represents your material.
 
