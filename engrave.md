@@ -101,8 +101,6 @@ This takes you into the engraving specifications for that particular colour.
 - Z Down
 - Z Engraving Pitch
 
-[INSERT PHOTO: Z Down and Z Engraving Pitch settings]
-
 ### Understanding the Z settings
 
 These two settings are important!
@@ -141,7 +139,7 @@ There are quite a few of them.
 
 Now it's time to prepare the actual machine.
 
-**Step 20.** Add the metal interlock (the chunk of metal to press down the safety switch into the interlock mechanism.
+**Step 20.** Add the metal interlock (the chunk of metal to press down the safety switch into the interlock mechanism).
 
 **Step 21.** Make sure the correct cutting bit is installed.
 
