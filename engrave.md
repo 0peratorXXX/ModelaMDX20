@@ -86,7 +86,7 @@ Now we need to tell the machine what material we're using and how to engrave it.
 
 **File → Print Setup → Properties**
 
-[INSERT PHOTO: Print Setup menu]
+![Print Setup menu](PHOTOS/printsetup.jpeg)
 
 **Step 15.** Set the material to whatever material you're using.
 
