@@ -66,7 +66,7 @@ You can add:
 - Patterns
 - Custom designs
 
-[INSERT PHOTO: Example Dr. Engrave design]
+![Example Dr. Engrave design](PHOTOS/exampledesign.jpeg)
 
 [INSERT PHOTO: Finished engraved example]
 
