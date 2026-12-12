@@ -19,7 +19,7 @@ This software allows you to design your own engraved items, from simple text and
 
 **Step 2.** Select the rectangle tool from the toolbar.
 
-[INSERT PHOTO: Rectangle tool]
+![Rectangle Button](PHOTOS/rectangle.png)
 
 **Step 3.** Draw a rectangle anywhere on the workspace.
 
