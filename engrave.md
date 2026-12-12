@@ -20,6 +20,7 @@ This software allows you to design your own engraved items, from simple text and
 **Step 2.** Select the rectangle tool from the toolbar.
 
 ![Rectangle Button](PHOTOS/rectangle.png)
+image from digitaldovetail
 
 **Step 3.** Draw a rectangle anywhere on the workspace.
 
@@ -30,6 +31,7 @@ This software allows you to design your own engraved items, from simple text and
 **Step 6.** Set the rectangle's dimensions to match the size of your material.
 
 ![Rectangle properties window](PHOTOS/properties.png)
+image from sharon moore
 
 This rectangle represents your material.
 
@@ -67,8 +69,9 @@ You can add:
 - Custom designs
 
 ![Example Dr. Engrave design](PHOTOS/exampledesign.jpeg)
-
+image from rolanddgasupport
 ![Finished engraved example](PHOTOS/example.jpeg)
+image from woodman.pt
 
 Make sure your design fits inside the smaller rectangle. Anything outside of it might not end up where you expect!
 
@@ -87,6 +90,7 @@ Now we need to tell the machine what material we're using and how to engrave it.
 **File → Print Setup → Properties**
 
 ![Print Setup menu](PHOTOS/printsetup.jpeg)
+image from ua blogs
 
 **Step 15.** Set the material to whatever material you're using.
 
