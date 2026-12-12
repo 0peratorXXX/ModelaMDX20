@@ -113,6 +113,47 @@ If the engraving pitch is set to 0, nothing will be engraved. You could set Z Do
 
 **Step 18.** Set Z Down and Z Engraving Pitch to the same value, using the appropriate verified settings for your material and job.
 
+### Using different colours for different engraving depths
+
+Dr. Engrave allows you to use different colours to separate parts of your design into different engraving groups.
+
+Each colour can have its own engraving specifications. This means you can engrave different parts of the same design to different depths.
+
+For example:
+
+- **Black:** Shallow engraving.
+- **Red:** Medium engraving.
+- **Blue:** Deeper engraving.
+
+These are example colour assignments. The actual engraving depths must be selected and checked for the material and job being used.
+
+**How it works**
+
+**Step 1.** Select an object in your design.
+
+**Step 2.** Change its line colour to the colour you want to use for that engraving group.
+
+**Step 3.** Repeat this for the other objects in your design, assigning colours according to the depth you want each group to have.
+
+**Step 4.** Open:
+
+**File → Print Setup → Properties**
+
+**Step 5.** Select the colour you want to configure.
+
+**Step 6.** Set the appropriate engraving specifications for that colour, using settings verified for the material and job.
+
+**Step 7.** Repeat for each colour used in your design.
+
+**IMPORTANT:**
+
+- Every colour used in the design must have its engraving specifications checked.
+- Objects with the same colour are assigned to the same engraving group.
+- The colour itself does not determine the depth. The engraving specifications assigned to that colour do.
+- Always check that the correct specifications are associated with each colour before sending the job to the machine.
+
+Using different colours allows you to create designs with multiple engraving depths, giving your finished design more detail and dimension.
+
 ### IMPORTANT: Start conservatively!
 
 Always make sure your intended engraving depth is less than the maximum amount of material you actually need to remove.
@@ -145,7 +186,9 @@ Now it's time to prepare the actual machine.
 
 Different bits are used for different materials and types of engraving.
 
-**[LINK: Cutting Bit Changing Guide — TO BE ADDED]**
+Move the head up so you can take out the milling bit. You can’t release the grub screws and let the milling bit fall out 
+because it will break. Hold one finger against the milling bit, undo the grub screws and take it out in a controlled way. 
+Make sure to **PUT IT BACK IN ITS CONTAINER**. Then put the new bit in and tighten.
 
 **Step 22.** Check the View LED.
 
